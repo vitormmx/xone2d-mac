@@ -1,10 +1,16 @@
-# TwoDecks
+# Xone:2D on the Mac
 
-Turns an Allen & Heath Xone:2D into a two-turntable mixer on a Mac.
+The Allen & Heath Xone:2D working on a current Mac: **sound card, MIDI and a two-deck mixer app**.
+
+| | Status |
+|---|---|
+| Sound card | Works on Apple Silicon through [Ozzy](https://github.com/mischa85/Ozzy), an open source driver by mischa85: 8 inputs, 8 outputs |
+| MIDI | Works over the same USB cable, also through Ozzy: faders, knobs, buttons and the lit cue buttons |
+| TwoDecks, the app in this repository | Mixes two turntables using the Xone's own faders and knobs |
 
 The Xone:2D is a MIDI controller with a sound card and two phono inputs, but it does not mix on its own. TwoDecks takes
-the two turntables from its inputs, mixes them, and sends the result back to its outputs, using the Xone's own faders
-and knobs. It lives in the menu bar. No DAW needed.
+the two turntables from its inputs, mixes them, and sends the result back to its outputs. It lives in the menu bar. No
+DAW needed.
 
 <img src="docs/panel.png" width="296" alt="The TwoDecks panel: two decks with EQ, fader and cue, master and headphones">
 
@@ -26,8 +32,8 @@ The faders' extra gain, the master gain, the limiter and the reconnection are ne
 
 - A Mac with macOS 13 or later and Apple's Command Line Tools (`xcode-select --install`). Xcode is not needed.
 - A Xone:2D.
-- A driver. On Apple Silicon, TwoDecks is developed with [Ozzy](https://github.com/mischa85/Ozzy), an open source driver
-  whose support for the Xone:2D is experimental. Install it first and check that the Xone shows up in Audio MIDI Setup.
+- The [Ozzy](https://github.com/mischa85/Ozzy) driver. Its support for the Xone:2D is experimental. Install it first and
+  check that the Xone shows up in Audio MIDI Setup. Ozzy is a separate project and is not included here.
 
 ## Build and run
 
